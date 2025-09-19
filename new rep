@@ -1,0 +1,5 @@
+        git add .
+        git add <filename>
+    git commit -m "Your descriptive commit message here"
+    git push <remote-name> <branch-name>
+        git push origin main
